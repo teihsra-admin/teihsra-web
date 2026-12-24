@@ -35,7 +35,7 @@ export default function PrivacyPage() {
           </h1>
 
           <p className="mt-5 text-sm text-white/40">
-            Effective 21 August 2026
+            Updated 25 December 2026
           </p>
         </div>
 
@@ -77,10 +77,10 @@ export default function PrivacyPage() {
             </h2>
 
             <p className="mt-4">
-              This website uses Google Analytics to understand website usage
-              and improve our digital presence. Google Analytics may use
-              cookies or similar technologies and may process technical
-              information about visits to the website.
+              Optional Google Analytics tracking has been suspended on this website. 
+              Essential website hosting and security services may still process
+              technical request information. Previous analytics information
+              is subject to the applicable provider and account retention settings.
             </p>
           </section>
 
@@ -105,9 +105,7 @@ export default function PrivacyPage() {
 
             <p className="mt-4">
               Information collected through this website may be used to
-              operate and improve the website, understand aggregate usage,
-              maintain security, respond to communications and support
-              legitimate organisational activities.
+              deliver the website, maintain security and respond to communications.
             </p>
           </section>
 
@@ -118,7 +116,7 @@ export default function PrivacyPage() {
 
             <p className="mt-4">
               TEIHSRA may use third-party infrastructure and services for
-              website hosting, analytics, email and related functionality.
+              website hosting, email and related functionality.
               Those providers may process limited information according to
               their own applicable terms and privacy policies.
             </p>
@@ -149,21 +147,40 @@ export default function PrivacyPage() {
             </p>
           </section>
 
-          <section>
+          <section id="privacy-requests">
             <h2 className="text-xl font-normal text-white">
-              9. Contact
+              9. Privacy requests and grievances
             </h2>
 
             <p className="mt-4">
-              For privacy-related enquiries, contact{" "}
+              Depending on applicable law and the processing involved, you may request information about your personal data, correction, completion, updating, erasure, withdrawal of consent for consent-based processing, grievance resolution or nomination. Some information may need to be retained for lawful purposes. We must verify identity and representative authority before taking action.
+            </p>
+            <p className="mt-4">For questions about clinical records, contact the hospital, clinic or practitioner responsible for them. For TEIHSRA account or product privacy requests, contact{" "}
               <a
-                href="mailto:connect@teihsra.com"
+                href="mailto:connect@teihsra.com?subject=Privacy%20inquiry"
                 className="text-[#B7ADFF] transition hover:text-white"
               >
                 connect@teihsra.com
               </a>
-              .
+              . Do not send medical records, patient identifiers, identity documents, passwords, recordings or clinical screenshots in ordinary email. Request a secure method first. An inquiry does not itself verify your identity or authorise a decision.
             </p>
+            <details lang="mr" className="mt-6"><summary className="cursor-pointer text-white">गोपनीयतेबाबत विनंती (मराठी)</summary>
+              <p className="mt-3">वैयक्तिक माहितीचा वापर, दुरुस्ती, हटवण्याची विनंती, संमती मागे घेणे किंवा गोपनीयतेची तक्रार यासाठी <a href="mailto:connect@teihsra.com?subject=Privacy%20inquiry">connect@teihsra.com</a> येथे संपर्क साधा. रुग्णालयाच्या नोंदींबाबत संबंधित रुग्णालयाशी संपर्क साधा. सामान्य ईमेलवर वैद्यकीय नोंदी किंवा ओळखपत्र पाठवू नका; सुरक्षित संपर्कमार्ग विचारा.</p>
+            </details>
+            <details lang="hi" className="mt-6"><summary className="cursor-pointer text-white">गोपनीयता अनुरोध (हिन्दी)</summary>
+              <p className="mt-3">व्यक्तिगत जानकारी के उपयोग, सुधार, मिटाने के अनुरोध, सहमति वापस लेने या गोपनीयता शिकायत के लिए <a href="mailto:connect@teihsra.com?subject=Privacy%20inquiry">connect@teihsra.com</a> पर संपर्क करें। अस्पताल के अभिलेखों के लिए संबंधित अस्पताल से संपर्क करें। सामान्य ईमेल से चिकित्सकीय अभिलेख या पहचान-पत्र न भेजें; सुरक्षित संपर्क का तरीका पूछें।</p>
+            </details>
+          </section>
+          <section>
+            <h2 className="text-xl font-normal text-white">Product privacy information</h2>
+            <p className="mt-4">This website notice does not replace the privacy information or institutional responsibilities of individual products.</p>
+            <ul className="mt-4 list-disc pl-6 space-y-2">
+              <li><a href="https://anvaya.teihsra.com/privacy.html">Anvaya — clinical documentation</a></li>
+              <li><a href="https://nukta.teihsra.com/privacy.html">Nukta — private surgical logbook</a></li>
+              <li><a href="https://alipta.teihsra.com/privacy.html">Alipta — local image editing</a></li>
+              <li><a href="https://shalya.teihsra.com/privacy.html">Shalya — synthetic prototype</a></li>
+              <li><a href="https://samvaad.teihsra.com">Samvaad — development preview</a></li>
+            </ul>
           </section>
         </div>
       </div>
