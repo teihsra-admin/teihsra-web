@@ -35,3 +35,13 @@ test("Anvaya parent product metadata includes a real social image and absolute p
   assert.match(root, /"https:\/\/www\.linkedin\.com\/company\/teihsra"/);
   assert.doesNotMatch(root, /"linkedin\.com\/company\/teihsra"/);
 });
+
+test("privacy-first parent site does not load optional analytics",()=>{
+ const layout=read("src/app/layout.tsx");
+ assert.doesNotMatch(layout,/googletagmanager\.com|gtag\(|G-KYEG98XYLE/);
+ const privacy=read("src/app/privacy/page.tsx");
+ assert.match(privacy,/Optional Google Analytics tracking has been suspended/);
+ assert.match(privacy,/Privacy requests and grievances/);
+ assert.match(privacy,/Do not send medical records/);
+ assert.match(privacy,/lang="mr"/); assert.match(privacy,/lang="hi"/);
+});
